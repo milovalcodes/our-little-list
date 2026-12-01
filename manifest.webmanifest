@@ -5,23 +5,23 @@
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fff7df",
-  "theme_color": "#18264c",
+  "background_color": "#1d4a4b",
+  "theme_color": "#1d4a4b",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "icon-christmas-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "sun-moon-personalized.png",
+      "src": "sun-moon-christmas.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "sun-moon-personalized.png",
+      "src": "sun-moon-christmas.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
